@@ -6,7 +6,7 @@
 
 ## Instalación
 
-```bash $ git clone https://github.com/SamaelAS/Sdominio```
+```bash $ git clone https://github.com/NosferatuFtp/Sdominios```
 
 ```bash $ cd Sdomin```
 
